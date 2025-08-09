@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Watermark positioning */
+.watermark {
+  position: fixed;
+  bottom: 8px;
+  right: 8px;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Subtle background animation for Start and Game screens */
+@keyframes backgroundPulse {
+  0%,
+  100% {
+    background-color: #fef9c3;
+  }
+  50% {
+    background-color: #fef08a;
+  }
+}
+
+.bg-animated {
+  animation: backgroundPulse 5s infinite;
+}
+
+/* Scratch grid cells */
+.scratch-cell {
+  width: 4rem;
+  height: 4rem;
+  background-color: #d1d5db;
+  border-radius: 0.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.scratch-cell.revealed {
+  background-color: white;
+}
+
+/* Prize icon movement (drag to prize legend) */
+@keyframes movePrize {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.2) translate(20px, -20px);
+  }
+  100% {
+    transform: scale(1) translate(0, 0);
+  }
+}
+
+.move-prize {
+  animation: movePrize 0.8s ease-in-out;
+}

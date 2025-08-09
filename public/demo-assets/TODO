@@ -1,0 +1,16 @@
+/public/demo-assets
+│
+├── icons/
+│   ├── coin.png        # TODO: Replace with high-quality coin icon matching design
+│   ├── gift.png        # TODO: Replace with high-quality gift icon
+│   ├── star.png        # TODO: Replace with high-quality star icon
+│
+├── backgrounds/
+│   ├── start-bg.jpg    # TODO: Add background image for Start screen
+│   ├── game-bg.jpg     # TODO: Add background image for Game screen
+│   ├── result-bg.jpg   # TODO: Add background image for Result screen
+│
+├── overlay/
+│   ├── scratch.png     # TODO: Scratch texture overlay for unrevealed cells
+│
+└── watermark.png       # “Built by ChatGPT-5 for demo purposes” watermark
